@@ -1,0 +1,18 @@
+h1 {
+    color: green
+}
+
+h2 {
+    color: red;
+}
+
+h3 {
+    color: rgb(140, 140, 140);
+}
+
+button {
+    padding: 10px;
+    background-color: lightblue;
+    border: none;
+    cursor: pointer;
+}
